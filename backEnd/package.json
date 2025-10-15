@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --exec ts-node -r tsconfig-paths/register src/index.ts",
-    "start": "nodemon --exec ts-node -r tsconfig-paths/register src/index.ts",
-    "build": "npx tsc",
+    "dev": "node init && nodemon --exec ts-node -r tsconfig-paths/register src/index.ts",
+    "start": "node init && nodemon --exec ts-node -r tsconfig-paths/register src/index.ts",
+    "build": "node init && npx tsc",
     "seed": "ts-node src/data/seed.ts"
   },
   "keywords": [],
