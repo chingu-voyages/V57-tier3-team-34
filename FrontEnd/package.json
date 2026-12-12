@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && npx @biomejs/biome format --write && vite",
-    "build": "node init && vite build",
+    "dev": "npx @biomejs/biome format --write && vite",
+    "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "format": "npx @biomejs/biome format --write",
